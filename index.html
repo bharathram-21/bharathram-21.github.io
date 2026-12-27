@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chakali Bharath — Aspiring Software Engineer and B.Tech ECE (2027) student from Kurnool, India. Portfolio featuring Python, AI/ML projects, skills, education, and certifications.">
+  <meta name="author" content="Chakali Bharath">
+
+  <!-- Open Graph tags for clean previews on LinkedIn, WhatsApp, etc. -->
+  <meta property="og:title" content="Chakali Bharath | Aspiring Software Engineer">
+  <meta property="og:description" content="Minimalist developer portfolio of Chakali Bharath — B.Tech ECE 2027, Python, Software Development & AI/ML.">
+  <meta property="og:type" content="website">
+
+  <title>Chakali Bharath | Aspiring Software Engineer</title>
+
+  <!-- Minimalist inline SVG favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23FFFFFF'%3ECB%3C/text%3E%3Ccircle cx='51' cy='15' r='5' fill='%23F5B700'/%3E%3C/svg%3E">
+
+  <!-- Free Google Fonts: Plus Jakarta Sans (Display), Inter (Body), JetBrains Mono (Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible skip link -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Top golden scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       STICKY NAVIGATION BAR (Reference 1 style)
+       ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Uppercase minimalist wordmark with gold dot -->
+      <a href="#home" class="brand" aria-label="Chakali Bharath Home">
+        <span class="brand-name">BHARATH<span class="brand-dot">.</span></span>
+      </a>
+
+      <!-- Centered navigation links -->
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="assets/Chakali_Bharath_Resume.pdf" class="btn btn-primary btn-sm nav-cv-mobile" id="downloadCvMobile" download>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+      </nav>
+
+      <!-- Right Download CV & Mobile Menu Toggle -->
+      <div class="nav-actions">
+        <a href="assets/Chakali_Bharath_Resume.pdf" class="btn btn-primary btn-sm nav-cv-desktop" id="downloadCvBtn" download>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         HERO SECTION (Two-tone heading + Circular Portrait + Gold Wave)
+         ============================================================ -->
+    <section class="hero" id="home">
+      <!-- Subtle soft cream/gold wave decorations -->
+      <div class="hero-wave hero-wave-left" aria-hidden="true"></div>
+      <div class="hero-wave hero-wave-right" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left column -->
+        <div class="hero-content reveal">
+          <div class="status-pill" role="status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Opportunities
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gold">Chakali Bharath</span><span class="accent-period">.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Aspiring Software Engineer <span class="subtitle-sep" aria-hidden="true">|</span> B.Tech ECE 2027.
+          </p>
+
+          <p class="hero-description">
+            Electronics and Communication Engineering student at G. Pullaiah College of Engineering and Technology, Kurnool. Passionate about software development, clean problem-solving, Python programming, and exploring practical AI &amp; Machine Learning solutions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              View Projects
+              <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-lg">
+              Contact Me
+            </a>
+          </div>
+
+          <!-- Compact social icon row -->
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://linkedin.com/in/c-bharath-b3b9a02ba" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn profile of Chakali Bharath" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://github.com/bharathram-21" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub profile of Chakali Bharath" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="mailto:chakalibharath86@gmail.com" class="social-icon-btn" aria-label="Email Chakali Bharath" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: Clean circular portrait + layered gold backdrop + floating notes -->
+        <div class="hero-media reveal reveal-delay-1">
+          <div class="portrait-stage">
+            <!-- Soft golden circle backdrop (Reference 1 + 2 fusion) -->
+            <div class="portrait-gold-circle" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+
+            <!-- Main natural portrait inside clean circle -->
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Chakali Bharath profile photograph"
+                class="portrait-img"
+                width="360"
+                height="360"
+                loading="eager"
+              >
+            </div>
+
+            <!-- Floating minimalist card left (Reference 1 signature) -->
+            <div class="float-card float-card-left">
+              <span class="float-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span class="float-text">Turning Ideas<br>into Real Solutions</span>
+            </div>
+
+            <!-- Floating minimalist card right (Reference 1 signature) -->
+            <div class="float-card float-card-right">
+              <div class="float-right-head">
+                <span class="float-dot-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </span>
+              </div>
+              <span class="float-mantra">Build<br>Learn<br>Improve<br>Repeat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT ME SECTION (Reference 1 asymmetric intro + 2x3 icon grid)
+         ============================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <!-- Left bio column -->
+          <div class="about-bio reveal">
+            <span class="section-eyebrow">About Me</span>
+            <h2 class="section-title">Get to know <span class="text-gold">me</span></h2>
+
+            <p class="about-text">
+              I am a B.Tech student in Electronics and Communication Engineering (2023–2027) at G. Pullaiah College of Engineering and Technology, Kurnool. I am focused on building a solid foundation in software development, structured programming, and data-driven technologies.
+            </p>
+            <p class="about-text">
+              My interests span core programming, problem-solving, and practical AI &amp; Machine Learning workflows. I am actively looking for opportunities to apply my skills, learn from real-world engineering teams, and contribute to meaningful projects.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+              Get in Touch
+              <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <!-- Right compact 2x3 information cards -->
+          <div class="about-info-grid reveal reveal-delay-1">
+            <article class="mini-info-card">
+              <div class="mini-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <span class="mini-info-label">Name</span>
+                <p class="mini-info-value">Chakali Bharath</p>
+              </div>
+            </article>
+
+            <article class="mini-info-card">
+              <div class="mini-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="mini-info-label">Email</span>
+                <p class="mini-info-value mini-info-break">chakalibharath86@gmail.com</p>
+              </div>
+            </article>
+
+            <article class="mini-info-card">
+              <div class="mini-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="mini-info-label">Location</span>
+                <p class="mini-info-value">Kurnool, Andhra Pradesh, India</p>
+              </div>
+            </article>
+
+            <article class="mini-info-card">
+              <div class="mini-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="mini-info-label">Phone</span>
+                <p class="mini-info-value">+91 8106143489</p>
+              </div>
+            </article>
+
+            <article class="mini-info-card">
+              <div class="mini-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <span class="mini-info-label">Education</span>
+                <p class="mini-info-value">B.Tech ECE (2023–2027)</p>
+                <span class="mini-info-sub">GPCET, Kurnool</span>
+              </div>
+            </article>
+
+            <article class="mini-info-card">
+              <div class="mini-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <span class="mini-info-label">Interests</span>
+                <p class="mini-info-value">Software Dev &amp; AI/ML</p>
+                <span class="mini-info-sub">Python · Problem Solving</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TECHNICAL SKILLS SECTION (Soft gold band + compact icon pills)
+         ============================================================ -->
+    <section class="section section-gold-band" id="skills">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">My Skills</span>
+            <h2 class="section-title">Technical <span class="text-gold">Skills</span></h2>
+          </div>
+          <p class="section-side-note">
+            Here are the languages, tools, and platforms I work with and continue to strengthen through coursework and projects.
+          </p>
+        </div>
+
+        <!-- Subtle category filter pills -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="language" role="tab" aria-selected="false">Languages &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="tool" role="tab" aria-selected="false">Tools &amp; Workflow</button>
+        </div>
+
+        <!-- Clean Reference 1 + Reference 2 compact white icon-cards -->
+        <div class="skills-pill-grid reveal reveal-delay-1" id="skillsGrid">
+          <!-- Python -->
+          <article class="skill-pill-card" data-category="language">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path fill="#3776AB" d="M15.88 3c-6.8 0-6.37 2.95-6.37 2.95l.01 3.06h6.49v.92H6.95S2.5 9.43 2.5 16.05s3.89 6.38 3.89 6.38h2.32v-3.07s-.13-3.89 3.83-3.89h6.59s3.7.06 3.7-3.58V6.19S23.4 3 15.88 3zm-3.66 2.13a1.19 1.19 0 1 1 0 2.38 1.19 1.19 0 0 1 0-2.38z"/><path fill="#FFD43B" d="M16.12 29c6.8 0 6.37-2.95 6.37-2.95l-.01-3.06h-6.49v-.92h9.06s4.45.5 4.45-6.12-3.89-6.38-3.89-6.38h-2.32v3.07s.13 3.89-3.83 3.89h-6.59s-3.7-.06-3.7 3.58v5.7S8.6 29 16.12 29zm3.66-2.13a1.19 1.19 0 1 1 0-2.38 1.19 1.19 0 0 1 0 2.38z"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>Python</h3>
+            </div>
+          </article>
+
+          <!-- Java (Basics) -->
+          <article class="skill-pill-card" data-category="language">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path fill="#EA2D2E" d="M12.3 21.6s-1.2.7.9.9c2.5.3 3.8.2 6.6-.3 0 0 .7.5 1.8.8-6.2 2.6-14-.2-9.3-1.4zM11.6 18.2s-1.4 1 .7 1.2c2.7.3 4.8.3 8.4-.4 0 0 .5.5 1.3.8-7.4 2.2-15.6.2-10.4-1.6zM17.3 13.7c1.6 1.8-.4 3.4-.4 3.4s3.9-2 2.1-4.5c-1.7-2.3-3-3.5 4-7.4 0 0-11 2.7-5.7 8.5z"/><path fill="#5382A1" d="M24.6 24.4s.9.7-1 1.3c-3.6 1.1-14.9 1.4-18.1 0-1.1-.5 1-1.2 1.7-1.3.7-.2 1.1-.1 1.1-.1-1.3-.9-8.1 1.7-3.5 2.5 12.6 2 23-.9 19.8-2.4z"/><path fill="#5382A1" d="M13 14.9s-5.7 1.4-2 1.9c1.6.2 4.7.2 7.6-.1 2.4-.2 4.8-.6 4.8-.6s-.8.4-1.4.8c-5.9 1.5-17.2.8-13.9-.7 2.7-1.3 4.9-1.3 4.9-1.3z"/><path fill="#EA2D2E" d="M19.8 2.5s2.1 2.1-2 5.3c-3.3 2.6-.8 4.1 0 5.8-1.9-1.7-3.3-3.2-2.4-4.6 1.4-2.1 5.2-3.1 4.4-6.5z"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>Java</h3>
+              <span class="skill-tag">(Basics)</span>
+            </div>
+          </article>
+
+          <!-- SQL (Basics) -->
+          <article class="skill-pill-card" data-category="language">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><ellipse cx="16" cy="8" rx="10" ry="4" fill="#3B82F6"/><path fill="#2563EB" d="M6 8v6c0 2.2 4.5 4 10 4s10-1.8 10-4V8c0 2.2-4.5 4-10 4S6 10.2 6 8z"/><path fill="#1D4ED8" d="M6 16v6c0 2.2 4.5 4 10 4s10-1.8 10-4v-6c0 2.2-4.5 4-10 4s-10-1.8-10-4z"/><ellipse cx="16" cy="8" rx="10" ry="4" fill="#60A5FA"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>SQL</h3>
+              <span class="skill-tag">(Basics)</span>
+            </div>
+          </article>
+
+          <!-- Git -->
+          <article class="skill-pill-card" data-category="tool">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path fill="#F05032" d="M29.4 14.7L17.3 2.6a1.9 1.9 0 0 0-2.6 0l-2.5 2.5 3.1 3.1a2.2 2.2 0 0 1 2.8 2.8l3 3a2.2 2.2 0 1 1-1.3 1.3l-2.8-2.8v7.3a2.2 2.2 0 1 1-1.8 0v-7.4a2.2 2.2 0 0 1-1.2-2.9l-3.1-3.1-8.3 8.3a1.9 1.9 0 0 0 0 2.6l12.1 12.1a1.9 1.9 0 0 0 2.6 0l12.1-12.1a1.9 1.9 0 0 0 0-2.6z"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>Git</h3>
+            </div>
+          </article>
+
+          <!-- GitHub -->
+          <article class="skill-pill-card" data-category="tool">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path fill="#181717" d="M16 3C8.8 3 3 8.8 3 16c0 5.7 3.7 10.6 8.9 12.3.6.1.9-.3.9-.6v-2.2c-3.6.8-4.4-1.7-4.4-1.7-.6-1.5-1.4-1.9-1.4-1.9-1.2-.8.1-.8.1-.8 1.3.1 2 1.3 2 1.3 1.1 2 3 1.4 3.7 1.1.1-.8.5-1.4.8-1.7-2.9-.3-5.9-1.4-5.9-6.4 0-1.4.5-2.6 1.3-3.5-.1-.3-.6-1.7.1-3.5 0 0 1.1-.3 3.6 1.3a12.3 12.3 0 0 1 6.5 0c2.5-1.7 3.6-1.3 3.6-1.3.7 1.8.3 3.2.1 3.5.8.9 1.3 2.1 1.3 3.5 0 5-3 6.1-5.9 6.4.5.4.9 1.2.9 2.4v3.6c0 .3.2.7.9.6A13 13 0 0 0 29 16c0-7.2-5.8-13-13-13z"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>GitHub</h3>
+            </div>
+          </article>
+
+          <!-- VS Code -->
+          <article class="skill-pill-card" data-category="tool">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path fill="#0065A9" d="M23.5 3L11.7 13.7 5.5 9 3 10.4v11.2L5.5 23l6.2-4.7L23.5 29 29 26.3V5.7L23.5 3zM7.6 18.7v-5.4l3 2.7-3 2.7zm15.9 3.6L15.1 16l8.4-6.3v12.6z"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>VS Code</h3>
+            </div>
+          </article>
+
+          <!-- Google Colab -->
+          <article class="skill-pill-card" data-category="tool">
+            <span class="skill-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="11" cy="16" r="6.5" fill="none" stroke="#F9AB00" stroke-width="4"/><circle cx="21" cy="16" r="6.5" fill="none" stroke="#E37400" stroke-width="4"/></svg>
+            </span>
+            <div class="skill-pill-text">
+              <h3>Google Colab</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION (Reference 1 clean white card + preview mockup)
+         ============================================================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">My Projects</span>
+            <h2 class="section-title">Featured <span class="text-gold">Projects</span></h2>
+          </div>
+          <p class="section-side-note">
+            Here is the project I have worked on that reflects my interest in Python, data, and applied AI/ML.
+          </p>
+        </div>
+
+        <article class="project-card reveal">
+          <!-- Left: Conceptual UI screenshot mockup (easily swap with real image!) -->
+          <div class="project-preview">
+            <!--
+              TO USE YOUR REAL PROJECT SCREENSHOT:
+              1. Save it as assets/ai-resume-screening.png
+              2. Uncomment the <img> below and remove the .mockup-window div.
+              <img src="assets/ai-resume-screening.png" alt="AI Resume Screening System screenshot" class="project-screenshot">
+            -->
+            <div class="mockup-window" aria-label="Conceptual preview of AI Resume Screening System">
+              <div class="mockup-bar-top">
+                <div class="mockup-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="mockup-url">ai-resume-screening.app</span>
+                <span class="mockup-badge-mini">Preview</span>
+              </div>
+              <div class="mockup-inner">
+                <div class="mockup-head">
+                  <div>
+                    <span class="mockup-kicker">NLP Screening Workflow</span>
+                    <div class="mockup-h">Resume Match Overview</div>
+                  </div>
+                  <span class="mockup-chip-dark">Scikit-learn</span>
+                </div>
+
+                <div class="mockup-upload">
+                  <span>Job Description Parsed</span>
+                  <span class="mockup-upload-pill">TF-IDF · NLP</span>
+                </div>
+
+                <div class="mockup-list">
+                  <div class="mockup-item">
+                    <span class="mockup-rank gold">01</span>
+                    <div class="mockup-item-meta">
+                      <strong>Sample Resume A</strong>
+                      <span>Python · Pandas · NLP</span>
+                    </div>
+                    <div class="mockup-meter" aria-hidden="true"><span style="width: 84%"></span></div>
+                  </div>
+                  <div class="mockup-item">
+                    <span class="mockup-rank">02</span>
+                    <div class="mockup-item-meta">
+                      <strong>Sample Resume B</strong>
+                      <span>Python · SQL · Data</span>
+                    </div>
+                    <div class="mockup-meter" aria-hidden="true"><span style="width: 65%"></span></div>
+                  </div>
+                  <div class="mockup-item">
+                    <span class="mockup-rank">03</span>
+                    <div class="mockup-item-meta">
+                      <strong>Sample Resume C</strong>
+                      <span>Java · Git · Basics</span>
+                    </div>
+                    <div class="mockup-meter" aria-hidden="true"><span style="width: 46%"></span></div>
+                  </div>
+                </div>
+                <p class="mockup-note">Conceptual mockup — replace with actual project screenshot</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Project information -->
+          <div class="project-info">
+            <div class="project-title-row">
+              <h3 class="project-title">AI Resume Screening System</h3>
+              <span class="project-tag">ML &amp; NLP</span>
+            </div>
+
+            <p class="project-desc">
+              An automated resume screening system designed to analyze and organize candidate resumes against job description requirements using Machine Learning and Natural Language Processing.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Preprocesses and organizes resume text using <strong>Python</strong> and <strong>Pandas</strong>.</li>
+              <li>Applies <strong>NLP</strong> techniques to extract key terms and compare skills against role requirements.</li>
+              <li>Uses <strong>Scikit-learn</strong> workflows to streamline candidate screening and reduce manual effort.</li>
+              <li>Built as an end-to-end learning project focused on practical ML fundamentals.</li>
+            </ul>
+
+            <div class="tech-chips" aria-label="Technologies used">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>Scikit-learn</span>
+              <span>Machine Learning</span>
+              <span>NLP</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="#" class="btn btn-primary" data-placeholder-link="demo" aria-label="Live Demo for AI Resume Screening System (placeholder)">
+                Live Demo (Placeholder)
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="#" class="btn btn-secondary" data-placeholder-link="github" aria-label="View Code for AI Resume Screening System (placeholder)">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                View Code (Placeholder)
+              </a>
+              <button type="button" class="btn btn-text" id="openProjectModal">Details</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION & CERTIFICATIONS SIDE-BY-SIDE (Reference 1 layout!)
+         ============================================================ -->
+    <section class="section section-subtle" id="education">
+      <div class="container">
+        <div class="edu-cert-grid">
+          <!-- Left: Education -->
+          <div class="reveal">
+            <span class="section-eyebrow">Education</span>
+            <h2 class="section-title section-title-sm">My <span class="text-gold">Education</span></h2>
+
+            <div class="stack-list">
+              <article class="stack-card">
+                <div class="stack-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </div>
+                <div class="stack-body">
+                  <div class="stack-head">
+                    <h3>B.Tech — Electronics &amp; Communication Engineering</h3>
+                    <span class="stack-date">2023 – 2027</span>
+                  </div>
+                  <p class="stack-sub">G. Pullaiah College of Engineering and Technology, Kurnool</p>
+                </div>
+              </article>
+
+              <article class="stack-card">
+                <div class="stack-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </div>
+                <div class="stack-body">
+                  <div class="stack-head">
+                    <h3>Intermediate</h3>
+                    <!-- Replace [Years] with your actual years -->
+                    <span class="stack-date placeholder-date">[Years]</span>
+                  </div>
+                  <p class="stack-sub">SR Junior College, Kurnool</p>
+                </div>
+              </article>
+
+              <article class="stack-card">
+                <div class="stack-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </div>
+                <div class="stack-body">
+                  <div class="stack-head">
+                    <h3>Class X</h3>
+                    <!-- Replace [Year] with your actual completion year -->
+                    <span class="stack-date placeholder-date">[Year]</span>
+                  </div>
+                  <p class="stack-sub">Sri Raghavendra High School, Kurnool</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Certifications -->
+          <div class="reveal reveal-delay-1" id="certificates">
+            <span class="section-eyebrow">Certifications</span>
+            <h2 class="section-title section-title-sm"><span class="text-gold">Certifications</span></h2>
+
+            <div class="stack-list">
+              <article class="stack-card">
+                <div class="stack-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div class="stack-body">
+                  <div class="stack-head">
+                    <h3>ServiceNow Fundamentals</h3>
+                  </div>
+                  <p class="stack-sub">ServiceNow · <span class="placeholder-inline">[Add date / verify link]</span></p>
+                </div>
+              </article>
+
+              <article class="stack-card">
+                <div class="stack-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                </div>
+                <div class="stack-body">
+                  <div class="stack-head">
+                    <h3>AWS Cloud Practitioner</h3>
+                  </div>
+                  <p class="stack-sub">Amazon Web Services · <span class="placeholder-inline">[Add date / verify link]</span></p>
+                </div>
+              </article>
+
+              <article class="stack-card">
+                <div class="stack-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+                </div>
+                <div class="stack-body">
+                  <div class="stack-head">
+                    <h3>SAP Basics</h3>
+                  </div>
+                  <p class="stack-sub">SAP · <span class="placeholder-inline">[Add date / verify link]</span></p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements strip below -->
+        <div class="achievements-block reveal">
+          <span class="section-eyebrow">Achievements</span>
+          <div class="achievements-row">
+            <article class="achievement-card">
+              <div class="stack-icon stack-icon-dark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              </div>
+              <div>
+                <h3>College-Level Hackathon Participation</h3>
+                <p>Participated in a college-level hackathon, collaborating under time constraints to structure and build a practical solution.</p>
+              </div>
+            </article>
+
+            <article class="achievement-card">
+              <div class="stack-icon stack-icon-dark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <h3>Problem-Solving &amp; Teamwork</h3>
+                <p>Consistently applies structured problem-solving and dependable teamwork across academic projects and peer collaboration.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT CTA BANNER (Reference 1 "Let's Work Together" band!)
+         ============================================================ -->
+    <section class="section contact-banner-section" id="contact">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-banner-left">
+            <h2 class="banner-title">Let's Work <span class="text-gold">Together</span></h2>
+            <p class="banner-desc">
+              I am actively looking for opportunities in Software Development and AI/ML. Feel free to reach out for internships, entry-level roles, or collaboration.
+            </p>
+            <div class="banner-meta">
+              <button type="button" class="meta-copy-pill" id="copyEmailBtn" title="Click to copy email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                chakalibharath86@gmail.com
+              </button>
+              <a href="tel:+918106143489" class="meta-link-pill">+91 8106143489</a>
+            </div>
+          </div>
+
+          <div class="contact-banner-actions">
+            <a href="mailto:chakalibharath86@gmail.com" class="btn btn-primary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              Send Email
+            </a>
+            <a href="https://linkedin.com/in/c-bharath-b3b9a02ba" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              Connect on LinkedIn
+            </a>
+            <a href="https://github.com/bharathram-21" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       MINIMALIST FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-name footer-wordmark">BHARATH<span class="brand-dot">.</span></span>
+        <span class="footer-copy">&copy; <span id="currentYear">2026</span> Chakali Bharath</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PROJECT DETAILS MODAL
+       ============================================================ -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow">Project Overview</span>
+          <h3 id="modalTitle" class="modal-title">AI Resume Screening System</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>
+          <strong>Purpose:</strong> Manually reviewing resumes is slow and inconsistent. The AI Resume Screening System uses a structured Python pipeline to evaluate candidate resumes against job description requirements.
+        </p>
+        <h4>Core Stack &amp; Approach</h4>
+        <ul>
+          <li><strong>Python &amp; Pandas:</strong> Data cleaning, preprocessing, and structured organization of resume text.</li>
+          <li><strong>NLP:</strong> Extracting meaningful keywords and matching candidate skills with role descriptions.</li>
+          <li><strong>Scikit-learn &amp; ML:</strong> Text vectorization and similarity-based screening workflow.</li>
+        </ul>
+        <p class="modal-note">
+          <strong>Setup Note:</strong> Add your real repository and live demo URLs to <code>CONFIG.projectLinks</code> in <code>script.js</code> to activate the live buttons automatically.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
