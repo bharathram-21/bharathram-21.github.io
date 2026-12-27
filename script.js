@@ -12,7 +12,7 @@
   const CONFIG = {
     email: 'chakalibharath86@gmail.com',
     // Set to true once you place your PDF at assets/Chakali_Bharath_Resume.pdf
-    resumeUploaded: false,
+    resumeUploaded: true,
     resumePath: 'assets/Chakali_Bharath_Resume.pdf',
     // Paste your actual project URLs below to activate the live buttons
     projectLinks: {
